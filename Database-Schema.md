@@ -20,6 +20,8 @@
 | title       | varchar   | not null              |
 | createdAt   | timestamp | not null              |
 | updatedAt   | timestamp | not null              |
+- userId references Users.id
+- albumId references Albums.id
 
 
 ## Albums
@@ -31,6 +33,7 @@
 | imageUrl    | varchar   |                       |
 | createdAt   | timestamp | not null              |
 | updatedAt   | timestamp | not null              |
+- userId references Users.id
 
 ## Comments
 | column name | data type | details               |
@@ -41,6 +44,8 @@
 | body        | text      | not null              |
 | createdAt   | timestamp | not null              |
 | updatedat   | timestamp | not null              |
+- userId references Users.id
+- songId references Songs.id
 
 ## Visual
 ![Database Schema](https://i.imgur.com/gHQ43WV.png)

@@ -15,11 +15,12 @@
 |-------------|-----------|-----------------------|
 | id          | int       | not null, primary key |
 | userId      | int       | not null              |
-| userId      | int       |                       |
+| albumId     | int       |                       |
 | url         | varchar   | not null              |
 | title       | varchar   | not null              |
 | createdAt   | timestamp | not null              |
 | updatedAt   | timestamp | not null              |
+
 
 ## Albums
 | column name | data type | details               |
